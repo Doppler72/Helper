@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+    font-family: "PT Sans", sans-serif;
+}
+
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 64px;
+    background-color: rgb(250, 210, 210);
+}
+nav {
+    display: flex;
+    gap: 32px;
+    height: 100%;
+    align-items: center;
+}
+.logo {
+    height: 60%;
+}
+.logo img {
+    height: 100%;
+}
+.menu-elements {
+    display: flex;
+}
+.hero {
+    height: 80vh;
+    display: flex; 
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 20px;
+    
+}
+.hero .left_hero {
+    display: flex;
+    width: 50%;
+    flex-direction: column;
+    justify-content: space-around;
+    margin: auto;
+    padding: 0 64px;
+
+}
+.hero .right_hero {
+    display: flex;
+    width: 50%;
+    height: 80%;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 5%;
+    padding: 5%; 
+    border: 2px solid black;
+    border-radius: 10px;
+    
+}
+.buttons_hero {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 5%;
+    padding-top: 4%;
+}
+.left_hero .main_button_hero{
+    background: black;
+    border: 3px solid black;
+    color: white;
+    width: fit-content;
+    padding: 16px 32px;
+    font-family: "PT Sans Caption", sans-serif;
+    border-radius: 20px;
+}
+.left_hero .second_button_hero{
+    background: white;
+    border: 3px solid black;
+    border-radius: 20px;
+    color: black;
+    width: fit-content;
+    padding: 16px 32px;
+    font-family: "PT Sans Caption", sans-serif;
+}
+.right_elements {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.primer {
+    display: flex;
+    flex-direction: column;
+
+}
+.primer_title {
+    text-align: center;
+}
+.hero_grid {
+    display: grid;
+    grid-template-rows: auto;
+    grid-template-columns: auto;
+    grid-template-areas: 
+    "a b b"
+    "a c c"
+    "d e e"
+    "d f f"
+    "g h h"
+    "g l l";
+    
+}
+.a { grid-area: a;  text-align: center; border-top: 1px solid black; border-top-left-radius: 12px; border-bottom: 1px solid black; border-bottom-left-radius: 12px;}
+.b { grid-area: b;  text-align: center; border-top: 1px solid black; border-top-right-radius: 12px;}
+.c { grid-area: c;  text-align: center; border-bottom: 1px solid black;border-bottom-right-radius: 12px;}
+
+.d { grid-area: d;  text-align: center; border-top: 1px solid black; border-top-left-radius: 12px; border-bottom: 1px solid black; border-bottom-left-radius: 12px; margin-top: 10px;}
+.e { grid-area: e;  text-align: center; border-top: 1px solid black; border-top-right-radius: 12px; margin-top: 10px; }
+.f { grid-area: f;  text-align: center; border-bottom: 1px solid black;border-bottom-right-radius: 12px; }
+
+.g { grid-area: g;  text-align: center; border-top: 1px solid black; border-top-left-radius: 12px; border-bottom: 1px solid black; border-bottom-left-radius: 12px; margin-top: 10px;}
+.h { grid-area: h;  text-align: center; align-self: baseline; border-top: 1px solid black; border-top-right-radius: 12px; margin-top: 10px;}
+.l { grid-area: l;  text-align: center; border-bottom: 1px solid black;border-bottom-right-radius: 12px;}
+
+.primer_element {
+    border: 1px solid black;
+    flex-direction: column;
+    justify-content: space-between;
+    gap:5%;
+}
